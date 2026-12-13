@@ -56,7 +56,12 @@ python -m venv .venv
 pip install -r requirements.txt
 copy .env.example .env
 ```
-Заполните `.env`: укажите `GEMINI_API_KEY`, пути `GAME_DIR`, `WORK_DIR`, `FSBANKCL_PATH` и `VGMSTREAM_PATH`. Скопируйте оригинальные `Dialogue.bank` и `Music.bank` в `%WORK_DIR%\Desktop\`.
+Заполните `.env`:
+- `GEMINI_API_KEY` — ключ Google AI Studio.
+- `HTTP_PROXY` / `HTTPS_PROXY` — **прокси для доступа к Gemini API** (если из вашего региона API недоступен напрямую, укажите в формате `http://user:pass@host:port` или `http://host:port`; если доступ прямой — оставьте пустым).
+- `GAME_DIR`, `WORK_DIR`, `FSBANKCL_PATH`, `VGMSTREAM_PATH` — пути к игре, рабочей папке и внешним утилитам.
+
+Скопируйте оригинальные `Dialogue.bank` и `Music.bank` в `%WORK_DIR%\Desktop\`.
 
 ### 2. Пошаговый запуск
 ```powershell
