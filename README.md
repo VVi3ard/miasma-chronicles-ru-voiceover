@@ -1,6 +1,6 @@
 # Miasma Chronicles — Русская закадровая озвучка (Gemini TTS)
 
-Полная фанатская русская закадровая озвучка для игры **Miasma Chronicles** (Unreal Engine 4 + FMOD Studio 2.1.15), созданная с использованием **Google Gemini API** (`gemini-3.8-flash-tts` + `gemini-3.5-flash-lite`) на базе официальных русских субтитров.
+Полная фанатская русская закадровая озвучка для игры **Miasma Chronicles** (версия **`1.1.1729.42704 (GOG)`**, Unreal Engine 4 + FMOD Studio 2.1.15), созданная с использованием **Google Gemini API** (`gemini-3.8-flash-tts` + `gemini-3.5-flash-lite`) на базе официальных русских субтитров.
 
 ## Что озвучено (100% игры)
 - **Dialogue.bank — 6,229 слотов** (`5,385` базовых реплик + `844` автоматически синхронизированных дубликатов и `_v2`/`_v3` вариантов):
@@ -17,6 +17,8 @@
 ---
 
 ## Установка готовой озвучки (для игроков)
+
+> **Совместимая версия игры:** `1.1.1729.42704 (GOG)`
 
 1. Скачайте архив `MiasmaChronicles_RU_Voiceover_v1.0.zip` из раздела **[Releases](https://github.com/VVi3ard/miasma-chronicles-ru-voiceover/releases)**.
 2. *(Рекомендуется)* Сделайте резервные копии оригинальных файлов игры:
